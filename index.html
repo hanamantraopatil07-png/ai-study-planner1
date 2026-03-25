@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📚 AI Study Planner</h1>
+</header>
+
+<div class="container">
+
+  <h2>Add Study Task</h2>
+  <input type="text" id="subject" placeholder="Enter subject">
+  <input type="number" id="hours" placeholder="Hours">
+  <button onclick="addTask()">Add Task</button>
+
+  <h2>Your Plan</h2>
+  <ul id="taskList"></ul>
+
+  <button onclick="generatePlan()">🤖 Generate AI Plan</button>
+
+  <h2>AI Suggestions</h2>
+  <div id="aiOutput"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
